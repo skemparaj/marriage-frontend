@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Your Wedding Package</title>
+  <link rel="stylesheet" href="page2.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Elite Weddings – Booking Form</h1>
+    <p class="subtitle">Let’s bring your celebration to life 🎉</p>
+  </header>
+
+  <section class="booking-form">
+    <h2>Package Booking Form</h2>
+    <form action ="booking.jsp" method="post"> 
+      <label for="name">Your Full Name:</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required />
+
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required />
+
+      <label for="phone">Contact Number:</label>
+      <input type="tel" id="phone" name="phone" placeholder="Phone Number" required />
+
+      <label for="package">Select Package:</label>
+      <select id="package" name="pack" required>
+        <option value="">-- Choose a Package --</option>
+        <option>Royal Décor Package</option>
+        <option>Lights & Ambience</option>
+        <option>Luxury Catering</option>
+        <option>Photo & Videography</option>
+        <option>Venue & Logistics</option>
+        <option>Mehndi</option>
+        <option>Music and DJ</option>
+        <option>Wedding Makeup</option>
+      </select>
+
+      <label for="date">Preferred Event Date:</label>
+      <input type="date" id="date" name="date" required />
+
+      <label for="message">Additional Notes:</label>
+      <textarea id="message" name="message" rows="4" placeholder="Anything else we should know?"></textarea>
+
+      <button type="submit">Submit Booking</button> 
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Elite Weddings | Managed by Kemparaj Events | Contact: bookings@eliteweddings.in</p>
+  </footer>
+
+</body>
+</html>
+
+</body>
+</html>

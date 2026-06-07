@@ -1,0 +1,184 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom, #fffafc, #fce4ec);
+  color: #333;
+}
+
+header {
+  background-color: #ad1457;
+  color: white;
+  padding: 2rem;
+  text-align: center;
+}
+
+.top-nav {
+  background-color: #ad1457;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+.top-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: inline-flex;
+  gap: 2rem;
+}
+
+.top-nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1rem;
+  transition: color 0.3s ease;
+}
+
+.top-nav a:hover {
+  color: #fff0f5;
+}
+
+.info-section {
+  background-color: #fff0f5;
+  padding: 2rem;
+  margin: 2rem 0;
+}
+
+.subtitle {
+  font-style: italic;
+  font-size: 1.1rem;
+  margin-top: 0.5rem;
+}
+
+.intro {
+  text-align: center;
+  padding: 2rem;
+  background-color: #fff0f5;
+}
+
+.package-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.package-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  overflow: hidden;
+  padding: 1rem;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.package-card:hover {
+  transform: scale(1.03);
+}
+
+.package-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.package-card h3 {
+  color: #880e4f;
+  margin: 0.5rem 0;
+}
+
+.package-card .price {
+  color: #bb185e;
+  font-weight: bold;
+}
+
+.package-card button {
+  background-color: #b6184d;
+  color: white;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 0.5rem;
+}
+
+footer {
+  background: #222;
+  color: #eee;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+.about-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+  padding: 0 1rem;
+}
+
+.about-gallery img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.about-gallery img:hover {
+  transform: scale(1.03);
+}
+
+.contact-enhanced {
+  padding: 2.5rem;
+  background: #fff0f5;
+  text-align: center;
+}
+
+.contact-enhanced h2 {
+  color: #ad1457;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.contact-note {
+  font-style: italic;
+  color: #6a1b9a;
+  margin-bottom: 2rem;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-size: 1rem;
+  color: #333;
+}
+
+.contact-item img {
+  width: 24px;
+  height: 24px;
+}
+
+.contact-item a {
+  color: #ad1457;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact-item a:hover {
+  text-decoration: underline;
+}
+
